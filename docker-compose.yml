@@ -3,7 +3,7 @@ services:
     build:
       context: .
       args:
-      - WOW_TOOLS_VERSION=0.9.0
+      - WOW_TOOLS_VERSION=0.10.0
     ports:
     - "5080:8080"
     volumes:
